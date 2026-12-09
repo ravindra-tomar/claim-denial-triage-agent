@@ -71,3 +71,17 @@ The API key must never be committed.
 The deterministic engine remains authoritative for
 deadlines, payer restrictions and approval safeguards.
 
+
+## Environment Configuration
+
+Copy the environment template:
+
+Copy-Item .env.example .env
+
+Set TRIAGE_MODE=llm and provide your Groq API key
+in the .env file to enable LLM integration.
+
+Set TRIAGE_MODE=rules for deterministic execution
+without an external API.
+
+The .env file is excluded from version control.
