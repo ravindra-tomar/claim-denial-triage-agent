@@ -1,0 +1,3487 @@
+[
+  {
+    "line_id": "DL-0001",
+    "action": "APPEAL",
+    "deadline": "2027-01-20",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0002",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Timely filing denial is provider liability; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0003",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Non-covered service without a signed waiver; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0004",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-22",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0005",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-19",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0006",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-17",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0007",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0008",
+    "action": "APPEAL",
+    "deadline": "2026-11-10",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0009",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Timely filing denial is provider liability; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0010",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Timely filing denial is provider liability; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0011",
+    "action": "APPEAL",
+    "deadline": "2027-01-01",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0012",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "The appeal window expired on 2026-07-16; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0013",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Timely filing denial is provider liability; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0015",
+    "action": "APPEAL",
+    "deadline": "2026-12-24",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0016",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-12-08",
+    "status": "READY",
+    "reason": "Supply complete and correct claim information. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0017",
+    "action": "APPEAL",
+    "deadline": "2027-01-10",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0018",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Timely filing denial is provider liability; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0020",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-11-30",
+    "status": "READY",
+    "reason": "Supply complete and correct claim information. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0021",
+    "action": "APPEAL",
+    "deadline": "2026-12-19",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0023",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-05-20",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0024",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md"
+    ]
+  },
+  {
+    "line_id": "DL-0025",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-06-30",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0026",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-09",
+    "status": "READY",
+    "reason": "Verify the rendering provider identifier. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0027",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-09-26",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0028",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-04",
+    "status": "READY",
+    "reason": "Have coding verify the diagnosis and procedure pointers, then resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-11",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0029",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-05",
+    "status": "READY",
+    "reason": "Replace modifier 59 with the applicable X modifier after verifying distinct service documentation; resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0030",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-06",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0032",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-08-02",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0033",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-12-09",
+    "status": "READY",
+    "reason": "Review and correct the inconsistent modifier.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-4",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0034",
+    "action": "APPEAL",
+    "deadline": "2027-04-08",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0035",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-14",
+    "status": "READY",
+    "reason": "Supply complete and correct claim information. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0036",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-28",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0037",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0038",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-19",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0039",
+    "action": "APPEAL",
+    "deadline": "2026-11-11",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0040",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-13",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0041",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md"
+    ]
+  },
+  {
+    "line_id": "DL-0042",
+    "action": "APPEAL",
+    "deadline": "2027-04-03",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0043",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-06-30",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0044",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md"
+    ]
+  },
+  {
+    "line_id": "DL-0046",
+    "action": "APPEAL",
+    "deadline": "2027-03-20",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0047",
+    "action": "APPEAL",
+    "deadline": "2026-12-26",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0048",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-22",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0049",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0050",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Timely filing denial is provider liability; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0051",
+    "action": "APPEAL",
+    "deadline": "2026-11-16",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0052",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "The corrected claim window expired on 2026-09-09; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0053",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Timely filing denial is provider liability; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0054",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0055",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md"
+    ]
+  },
+  {
+    "line_id": "DL-0056",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Timely filing denial is provider liability; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0057",
+    "action": "APPEAL",
+    "deadline": "2026-12-16",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0058",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-12-12",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0059",
+    "action": "APPEAL",
+    "deadline": "2026-12-22",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0060",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0061",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Timely filing denial is provider liability; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0062",
+    "action": "APPEAL",
+    "deadline": "2026-11-21",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0063",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-08",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0064",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-05-01",
+    "status": "READY",
+    "reason": "Have coding verify the diagnosis and procedure pointers, then resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-11",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0065",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0066",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-04-27",
+    "status": "READY",
+    "reason": "Have coding verify the diagnosis and procedure pointers, then resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-11",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0067",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-07-25",
+    "status": "READY",
+    "reason": "Have coding verify the diagnosis and procedure pointers, then resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-11",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0068",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0069",
+    "action": "APPEAL",
+    "deadline": "2027-01-06",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0070",
+    "action": "APPEAL",
+    "deadline": "2027-02-02",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0071",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0072",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-23",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0073",
+    "action": "APPEAL",
+    "deadline": "2027-01-25",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0074",
+    "action": "APPEAL",
+    "deadline": "2027-03-06",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0075",
+    "action": "APPEAL",
+    "deadline": "2026-11-12",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0076",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-12-21",
+    "status": "READY",
+    "reason": "Verify the rendering provider identifier. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0077",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-10",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0078",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0079",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-22",
+    "status": "READY",
+    "reason": "Have coding verify the diagnosis and procedure pointers, then resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-11",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0080",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-06-26",
+    "status": "READY",
+    "reason": "Verify the rendering provider identifier. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0081",
+    "action": "APPEAL",
+    "deadline": "2027-01-20",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0082",
+    "action": "APPEAL",
+    "deadline": "2026-12-11",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0084",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-17",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0085",
+    "action": "APPEAL",
+    "deadline": "2026-12-11",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0086",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-29",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0087",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md"
+    ]
+  },
+  {
+    "line_id": "DL-0088",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0089",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-03",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0090",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0091",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-07-24",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0092",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md"
+    ]
+  },
+  {
+    "line_id": "DL-0093",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-07-19",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0094",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-09",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0095",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Bluebonnet version 2 does not accept retro-authorization; request a provider write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0096",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Timely filing denial is provider liability; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0097",
+    "action": "APPEAL",
+    "deadline": "2026-11-29",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0098",
+    "action": "APPEAL",
+    "deadline": "2026-11-05",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0099",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Timely filing denial is provider liability; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0100",
+    "action": "APPEAL",
+    "deadline": "2026-12-15",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0101",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-20",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0102",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "The appeal window expired on 2026-09-15; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0103",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-07-26",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0104",
+    "action": "APPEAL",
+    "deadline": "2027-01-02",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0105",
+    "action": "APPEAL",
+    "deadline": "2027-03-30",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0106",
+    "action": "APPEAL",
+    "deadline": "2026-11-02",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0107",
+    "action": "APPEAL",
+    "deadline": "2027-01-08",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0108",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-09",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0109",
+    "action": "APPEAL",
+    "deadline": "2026-11-25",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0110",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-11-26",
+    "status": "READY",
+    "reason": "Review and correct the inconsistent modifier.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-4",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0111",
+    "action": "APPEAL",
+    "deadline": "2027-03-30",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0113",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-14",
+    "status": "READY",
+    "reason": "Review and correct the inconsistent modifier.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-4",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0116",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-09-18",
+    "status": "READY",
+    "reason": "Have coding verify the diagnosis and procedure pointers, then resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-11",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0117",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md"
+    ]
+  },
+  {
+    "line_id": "DL-0118",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-04",
+    "status": "READY",
+    "reason": "Replace modifier 59 with the applicable X modifier after verifying distinct service documentation; resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0119",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0120",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-05",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0121",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Credit adjustment; no denial work is needed.",
+    "citations": [
+      "data/README.md"
+    ]
+  },
+  {
+    "line_id": "DL-0123",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0124",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0125",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-07-31",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0127",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0128",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "The corrected claim window expired on 2026-08-12; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-11",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0129",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0130",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-07",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0131",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Timely filing denial is provider liability; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0132",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-01",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0133",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Bluebonnet version 2 does not accept retro-authorization; request a provider write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0135",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0136",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0137",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-08-19",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0138",
+    "action": "APPEAL",
+    "deadline": "2026-12-12",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0140",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-05-14",
+    "status": "READY",
+    "reason": "Review and correct the inconsistent modifier.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-4",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0142",
+    "action": "APPEAL",
+    "deadline": "2026-12-10",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0143",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md"
+    ]
+  },
+  {
+    "line_id": "DL-0144",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0145",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0146",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0147",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-13",
+    "status": "READY",
+    "reason": "Verify the rendering provider identifier. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0148",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Bluebonnet version 2 does not accept retro-authorization; request a provider write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0149",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-02",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0150",
+    "action": "APPEAL",
+    "deadline": "2026-11-19",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0151",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-09",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0152",
+    "action": "APPEAL",
+    "deadline": "2026-12-16",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0153",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "The appeal window expired on 2026-09-11; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0154",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0155",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-02",
+    "status": "READY",
+    "reason": "Supply complete and correct claim information. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0156",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0157",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Timely filing denial is provider liability; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0158",
+    "action": "APPEAL",
+    "deadline": "2026-11-06",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0159",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-09-15",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0160",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-23",
+    "status": "READY",
+    "reason": "Verify the rendering provider identifier. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0161",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-07-16",
+    "status": "READY",
+    "reason": "Have coding verify the diagnosis and procedure pointers, then resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-11",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0162",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-09-05",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0163",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0164",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Timely filing denial is provider liability; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0165",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-05-09",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0166",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0168",
+    "action": "APPEAL",
+    "deadline": "2027-01-05",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0169",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Timely filing denial is provider liability; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0170",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-12-03",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0172",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-21",
+    "status": "READY",
+    "reason": "Replace modifier 59 with the applicable X modifier after verifying distinct service documentation; resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0173",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-01",
+    "status": "READY",
+    "reason": "Supply complete and correct claim information. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0174",
+    "action": null,
+    "deadline": null,
+    "status": "NEEDS_REVIEW",
+    "reason": "CARC 119 is not in the approved reference; ask a senior biller.",
+    "citations": [
+      "kb/carc_rarc_reference.md#working-a-denied-line"
+    ]
+  },
+  {
+    "line_id": "DL-0175",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-12",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0176",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-11-29",
+    "status": "READY",
+    "reason": "Have coding verify the diagnosis and procedure pointers, then resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-11",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0177",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-12",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0178",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0179",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0180",
+    "action": "APPEAL",
+    "deadline": "2026-11-29",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0181",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-12-26",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0182",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0183",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-23",
+    "status": "READY",
+    "reason": "Replace modifier 59 with the applicable X modifier after verifying distinct service documentation; resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0184",
+    "action": "APPEAL",
+    "deadline": "2027-03-17",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0185",
+    "action": "APPEAL",
+    "deadline": "2026-11-12",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0186",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Duplicate claim: work the original line if necessary; do not resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-18",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md"
+    ]
+  },
+  {
+    "line_id": "DL-0187",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md"
+    ]
+  },
+  {
+    "line_id": "DL-0188",
+    "action": "APPEAL",
+    "deadline": "2027-01-02",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0189",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0190",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "The corrected claim window expired on 2026-09-05; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0191",
+    "action": "APPEAL",
+    "deadline": "2027-03-15",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0193",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Bluebonnet version 2 does not accept retro-authorization; request a provider write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0194",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0195",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "The appeal window expired on 2026-08-15; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0197",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-12-27",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0198",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-07-24",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0199",
+    "action": "APPEAL",
+    "deadline": "2027-01-06",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0200",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-27",
+    "status": "READY",
+    "reason": "Verify the rendering provider identifier. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0201",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0202",
+    "action": "APPEAL",
+    "deadline": "2027-03-11",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0203",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-08-18",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0204",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Timely filing denial is provider liability; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0205",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-06-07",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0206",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-04-29",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0207",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0208",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Timely filing denial is provider liability; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0209",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Duplicate claim: work the original line if necessary; do not resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-18",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0210",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0211",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-04-16",
+    "status": "READY",
+    "reason": "Supply complete and correct claim information. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0212",
+    "action": "APPEAL",
+    "deadline": "2026-12-04",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0213",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0214",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "The appeal window expired on 2026-07-29; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0215",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-11-29",
+    "status": "READY",
+    "reason": "Supply complete and correct claim information. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0216",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Credit adjustment; no denial work is needed.",
+    "citations": [
+      "data/README.md"
+    ]
+  },
+  {
+    "line_id": "DL-0217",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-29",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0218",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-07-21",
+    "status": "READY",
+    "reason": "Verify the rendering provider identifier. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0219",
+    "action": "APPEAL",
+    "deadline": "2026-12-10",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0220",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-05-26",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0221",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "The appeal window expired on 2026-10-14; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0222",
+    "action": "APPEAL",
+    "deadline": "2027-01-18",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0223",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-12-19",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0224",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md"
+    ]
+  },
+  {
+    "line_id": "DL-0225",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-13",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0226",
+    "action": "APPEAL",
+    "deadline": "2026-12-10",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0227",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0228",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-20",
+    "status": "READY",
+    "reason": "Review and correct the inconsistent modifier.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-4",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0229",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-07",
+    "status": "READY",
+    "reason": "Supply complete and correct claim information. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0231",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-08-15",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0232",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-05-27",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0233",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-15",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0234",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-24",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0235",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-02-23",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0236",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0237",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-05-01",
+    "status": "READY",
+    "reason": "Bill the primary payer and attach its remittance to the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-22",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0238",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-12-18",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0239",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-06-07",
+    "status": "READY",
+    "reason": "Have coding verify the diagnosis and procedure pointers, then resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-11",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0240",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Bluebonnet version 2 does not accept retro-authorization; request a provider write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0241",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-12",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0242",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Timely filing denial is provider liability; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0243",
+    "action": null,
+    "deadline": null,
+    "status": "NEEDS_REVIEW",
+    "reason": "CARC 119 is not in the approved reference; ask a senior biller.",
+    "citations": [
+      "kb/carc_rarc_reference.md#working-a-denied-line"
+    ]
+  },
+  {
+    "line_id": "DL-0244",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-10",
+    "status": "READY",
+    "reason": "Supply complete and correct claim information. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0245",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-29",
+    "status": "READY",
+    "reason": "Replace modifier 59 with the applicable X modifier after verifying distinct service documentation; resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0246",
+    "action": "APPEAL",
+    "deadline": "2026-12-07",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0247",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-15",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0248",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-28",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0249",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0251",
+    "action": "APPEAL",
+    "deadline": "2026-12-29",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0252",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-25",
+    "status": "READY",
+    "reason": "Supply complete and correct claim information. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0253",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-16",
+    "status": "READY",
+    "reason": "Supply complete and correct claim information. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0254",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-22",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0255",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-13",
+    "status": "READY",
+    "reason": "Review and correct the inconsistent modifier.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-4",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0256",
+    "action": "APPEAL",
+    "deadline": "2026-11-28",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0257",
+    "action": "APPEAL",
+    "deadline": "2027-02-27",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0258",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Duplicate claim: work the original line if necessary; do not resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-18",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0259",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-09-29",
+    "status": "READY",
+    "reason": "Verify the missing or invalid diagnosis. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0260",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Timely filing denial is provider liability; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0261",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Timely filing denial is provider liability; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0262",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0263",
+    "action": "APPEAL",
+    "deadline": "2026-12-23",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0264",
+    "action": "APPEAL",
+    "deadline": "2026-12-31",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0265",
+    "action": "APPEAL",
+    "deadline": "2026-11-24",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0266",
+    "action": "APPEAL",
+    "deadline": "2026-12-29",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0267",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0268",
+    "action": "APPEAL",
+    "deadline": "2027-03-19",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0269",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-06-24",
+    "status": "READY",
+    "reason": "Have coding verify the diagnosis and procedure pointers, then resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-11",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0270",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Service is included in another adjudicated procedure; do not rebill.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-97",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0271",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "The appeal window expired on 2026-06-08; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0272",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-12-18",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0273",
+    "action": "APPEAL",
+    "deadline": "2027-02-17",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0274",
+    "action": "APPEAL",
+    "deadline": "2027-04-05",
+    "status": "READY",
+    "reason": "Verify distinct service documentation and appeal with the records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0275",
+    "action": "APPEAL",
+    "deadline": "2027-04-10",
+    "status": "READY",
+    "reason": "Verify distinct service documentation and appeal with the records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0276",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Timely filing denial is provider liability; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0277",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md"
+    ]
+  },
+  {
+    "line_id": "DL-0278",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "The appeal window expired on 2026-10-23; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0279",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Duplicate claim: work the original line if necessary; do not resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-18",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0280",
+    "action": "NO_ACTION",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Contractual adjustment; no additional billing is indicated.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-45",
+      "kb/payer_policies/pinnacle_care_alliance.md"
+    ]
+  },
+  {
+    "line_id": "DL-0281",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-07",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0282",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-12-10",
+    "status": "READY",
+    "reason": "Have coding verify the diagnosis and procedure pointers, then resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-11",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0283",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Timely filing denial is provider liability; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0284",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-01-20",
+    "status": "READY",
+    "reason": "Attach the requested documentation and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-252",
+      "kb/payer_policies/bluebonnet_health_plan_v2.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0285",
+    "action": "APPEAL",
+    "deadline": "2026-12-07",
+    "status": "READY",
+    "reason": "Verify distinct service documentation and appeal with the records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0286",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-05-19",
+    "status": "READY",
+    "reason": "Verify the rendering provider identifier. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0287",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-05-06",
+    "status": "READY",
+    "reason": "Verify the rendering provider identifier. Resubmit the corrected claim.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-16",
+      "kb/payer_policies/gulf_coast_mutual_insurance.md",
+      "kb/carc_rarc_reference.md#remittance-advice-remark-codes",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0288",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2027-03-23",
+    "status": "READY",
+    "reason": "Verify distinct services, then add a payer-accepted NCCI modifier and resubmit.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-236",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0289",
+    "action": "APPEAL",
+    "deadline": "2026-12-07",
+    "status": "READY",
+    "reason": "Appeal with a retro-authorization request and supporting clinical records.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0290",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "The appeal window expired on 2026-05-20; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0291",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "The appeal window expired on 2026-08-01; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-197",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0292",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "PENDING_APPROVAL",
+    "reason": "Timely filing denial is provider liability; request a write-off. Obtain revenue-cycle manager approval.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-29",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "data/README.md#write-off-approval"
+    ]
+  },
+  {
+    "line_id": "DL-0293",
+    "action": "APPEAL",
+    "deadline": "2026-12-18",
+    "status": "READY",
+    "reason": "Appeal with clinical records and the ordering provider rationale.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-50",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0294",
+    "action": "CORRECT_AND_RESUBMIT",
+    "deadline": "2026-12-10",
+    "status": "READY",
+    "reason": "Review and correct the inconsistent modifier.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-4",
+      "kb/payer_policies/bluebonnet_health_plan_v1.md",
+      "kb/carc_rarc_reference.md#working-a-denied-line",
+      "data/payers.csv"
+    ]
+  },
+  {
+    "line_id": "DL-0295",
+    "action": "WRITE_OFF_REQUEST",
+    "deadline": null,
+    "status": "READY",
+    "reason": "Non-covered service without a signed waiver; request a write-off.",
+    "citations": [
+      "kb/carc_rarc_reference.md#carc-204",
+      "kb/payer_policies/pinnacle_care_alliance.md",
+      "data/README.md#write-off-approval"
+    ]
+  }
+]
