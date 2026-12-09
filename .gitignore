@@ -1,0 +1,28 @@
+# Assignment private data
+inputs/
+data/
+kb/
+eval/
+mock_services/
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# API credentials
+.env
+.env.*
+
+# Archives
+*.zip
+
+# IDE configuration
+.vscode/
+
+# Logs
+*.log
